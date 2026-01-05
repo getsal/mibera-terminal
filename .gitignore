@@ -61,3 +61,6 @@ Thumbs.db
 # Keep these committed for this project
 !docs/prd.md
 !docs/ja/
+
+# Third-party reference code (not our work)
+mibera-sheet-updater/
