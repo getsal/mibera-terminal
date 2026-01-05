@@ -64,3 +64,8 @@ Thumbs.db
 
 # Third-party reference code (not our work)
 mibera-sheet-updater/
+
+# Local image/trait data repository (linked but not committed)
+# Contains 9989 final images + 11 burned NFTs, trait parts, etc.
+mibera-dl/
+../mibera-dl/
