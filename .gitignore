@@ -63,9 +63,21 @@ Thumbs.db
 !docs/ja/
 
 # Third-party reference code (not our work)
-mibera-sheet-updater/
+mibera-sheet-updater/*
 
 # Local image/trait data repository (linked but not committed)
 # Contains 9989 final images + 11 burned NFTs, trait parts, etc.
 mibera-dl/
 ../mibera-dl/
+scripts
+AGENTS.md
+CLAUDE.md
+LOCAL_DATA.md
+PROCESS.md
+.cursorrules
+images/parcels/*
+docs/Traits_table_nobackground.xlsx
+docs/P&AFiles/*
+.agents
+.claude
+.gemini
